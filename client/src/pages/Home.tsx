@@ -436,13 +436,12 @@ export default function Home() {
               <h2>
                 Want a shop
                 <br />
-                <em>for your channel?</em>
+                <em>for your content?</em>
               </h2>
             </div>
             <div className="closing-bottom">
               <p>
-                Send us a link to your social media. We’ll take a look and come
-                back to you.
+                Email us and we’ll get back to you to see what we can do.
               </p>
               <a className="action" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">
                 Get in touch
