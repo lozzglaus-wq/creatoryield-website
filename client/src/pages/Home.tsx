@@ -436,16 +436,25 @@ export default function Home() {
               <h2>
                 Want a shop
                 <br />
-                <em>for your channel?</em>
+                <em>for your content?</em>
               </h2>
             </div>
             <div className="closing-bottom">
               <p>
-                Send us your channel link and we’ll tell you whether a shop
-                would suit it.
+                Email us and we’ll get back to you to see what we can do.
               </p>
               <a className="action" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">
                 Get in touch
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+            </div>
+            <div className="closing-website">
+              <p>
+                <strong>Want your own website built?</strong>
+                <span>Website builds from £250, handed over to you.</span>
+              </p>
+              <a className="action action-outline" href="/website-builds/">
+                See website builds
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
             </div>
@@ -456,10 +465,6 @@ export default function Home() {
         <div className="shell footer-main">
           <Brand light />
           <p>Affiliate shops for creators.</p>
-          <a href="/website-builds/">
-            Just want a paid site build?
-            <ArrowUpRight size={15} />
-          </a>
           <a href="#hero-title">
             Back to top
             <ArrowUpRight size={15} />

@@ -1374,6 +1374,38 @@ a:focus-visible {
   font-size: 12px;
   color: #6b8348;
 }
+.closing-website {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-top: 1px solid #a5c46f;
+  margin-top: 27px;
+  padding-top: 27px;
+}
+.closing-website p {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+  color: var(--night);
+}
+.closing-website strong {
+  font-size: 20px;
+  font-weight: 600;
+}
+.closing-website span {
+  font-size: 14px;
+  color: #4f6633;
+}
+.action-outline {
+  background: transparent;
+  color: var(--night);
+}
+.action-outline:hover {
+  background: var(--night);
+  color: var(--cream);
+}
 .site-footer {
   background: var(--night);
   color: var(--cream);
