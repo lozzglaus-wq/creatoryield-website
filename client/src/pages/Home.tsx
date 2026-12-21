@@ -9,7 +9,6 @@ import {
   Layers3,
   ChartNoAxesCombined,
   KeyRound,
-  MoveUpRight,
   Play,
 } from "lucide-react";
 import { Brand, SectionLabel } from "../components/creatoryield/Brand";
@@ -28,8 +27,8 @@ const process = [
     title: "Research\nand plan.",
     copy: "We study your channel and audience, then listen. You tell us what you use and what you won’t touch. Together we plan a shop around products your audience has a reason to buy.",
     points: [
-      "Channel and audience research",
-      "A product plan with a commercial purpose",
+      "You approve every product",
+      "A written plan before the build",
     ],
     detail: "Based on your input.",
   },
@@ -39,9 +38,8 @@ const process = [
     title: "Build\nyour shop.",
     copy: "We turn the plan into a fast, properly coded website on a domain set up for your channel, designed around your personality. It is built for search from the start, and your recommendations get a permanent home that can attract visitors on days you don’t post.",
     points: [
-      "Fast loading, properly coded pages",
-      "Responsive on phone, tablet and desktop",
-      "Technical SEO, indexing setup and metadata",
+      "Fast loading on phone, tablet and desktop",
+      "Technical SEO and indexing set up from day one",
     ],
     detail: "Built for search and speed.",
   },
@@ -51,8 +49,8 @@ const process = [
     title: "Manage\nand grow.",
     copy: "We use clicks and sales to see which products earn their place. New recommendations get visibility, and proven performers stay easy to find. We keep products current and review partner rates as your shop grows.",
     points: [
-      "Analytics guide product placement",
-      "New mentions and older favourites work together",
+      "Products and placement reviewed regularly",
+      "A live dashboard of your clicks and earnings",
     ],
     detail: "We run it from here.",
   },
@@ -153,13 +151,6 @@ export default function Home() {
             </div>
             <Storefront />
           </div>
-          <div className="hero-foot">
-            <span>FOR YOUTUBERS AND INFLUENCERS</span>
-            <span className="hero-foot-right">
-              UK BASED
-              <MoveUpRight size={16} />
-            </span>
-          </div>
         </section>
       </div>
 
@@ -189,7 +180,7 @@ export default function Home() {
                   latest product.
                 </p>
                 <a className="text-link" href="#process">
-                  How it works
+                  See the three stages
                   <ArrowUpRight size={18} />
                 </a>
               </div>
@@ -218,7 +209,7 @@ export default function Home() {
                   </div>
                   <span className="selling">
                     <i />
-                    Still listed
+                    Still live
                   </span>
                 </div>
                 <div className="recommendation">
@@ -271,7 +262,7 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                We also contact brands that fit your channel about paid partnerships and product deals, if we can land them. You approve everything.
+                We add brands with affiliate programmes to your shop. We also contact brands that fit your channel about paid partnerships and product deals, if we can land them. You approve everything.
               </p>
             </div>
             <div className="process-list">
@@ -345,7 +336,7 @@ export default function Home() {
                 <p>
                   <strong>We own the site, and you can buy it.</strong> We build,
                   host and manage the shop. If you ever want to take it over, you
-                  can buy it from us on the terms in the agreement.
+                  can buy it from us on terms agreed up front.
                 </p>
               </div>
               <p className="ownership-note">
@@ -414,7 +405,7 @@ export default function Home() {
             </div>
             <div className="pricing-bottom">
               <p>
-                Domain and hosting for the shop are covered in the agreement.
+                We pay for the domain and hosting of the shop.
               </p>
             </div>
           </div>
