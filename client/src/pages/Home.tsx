@@ -339,8 +339,8 @@ export default function Home() {
                 </p>
               </div>
               <p className="ownership-note">
-                The split, your dashboard access and the buy-out terms are agreed
-                in writing before we build.
+                The split and the buy-out terms are agreed in writing before we
+                build.
               </p>
             </div>
           </div>
