@@ -9,7 +9,6 @@ import {
   Layers3,
   ChartNoAxesCombined,
   KeyRound,
-  MoveUpRight,
   Play,
 } from "lucide-react";
 import { Brand, SectionLabel } from "../components/creatoryield/Brand";
@@ -21,25 +20,6 @@ import EmailContactDialog, {
   contactHref,
 } from "../components/creatoryield/EmailContactDialog";
 
-const comparisons = [
-  [
-    "Make your videos and posts",
-    "Build and run your shop",
-  ],
-  [
-    "Tell us what you’d stand behind",
-    "Plan the products around your channel",
-  ],
-  [
-    "Approve every product",
-    "Contact brands on your behalf",
-  ],
-  [
-    "Keep your own links and earnings",
-    "Share what the shop earns, on a split agreed up front",
-  ],
-];
-
 const process = [
   {
     number: "01",
@@ -47,9 +27,8 @@ const process = [
     title: "Research\nand plan.",
     copy: "We study your channel and audience, then listen. You tell us what you use and what you won’t touch. Together we plan a shop around products your audience has a reason to buy.",
     points: [
-      "Channel and audience research",
-      "Your approval on the product selection",
-      "A product plan with a commercial purpose",
+      "You approve every product",
+      "A written plan before the build",
     ],
     detail: "Based on your input.",
   },
@@ -57,13 +36,10 @@ const process = [
     number: "02",
     icon: Layers3,
     title: "Build\nyour shop.",
-    copy: "We turn the plan into a high quality website on a domain set up for your channel, properly coded and designed around your channel and personality, so it feels like yours rather than a template. Every page makes browsing easy and helps Google understand and rank your site, with responsive layouts, clear structure and technical SEO from the start. Your recommendations get a permanent home that can attract visitors and earn on days you don't post.",
+    copy: "We turn the plan into a fast, properly coded website on a domain set up for your channel, designed around your personality. It is built for search from the start, and your recommendations get a permanent home that can attract visitors on days you don’t post.",
     points: [
-      "Fast loading, properly coded pages",
-      "Responsive on phone, tablet and desktop",
-      "Clean site structure and internal linking",
-      "Technical SEO, indexing setup and metadata",
-      "Page speed tuned for visitors and search performance",
+      "Fast loading on phone, tablet and desktop",
+      "Technical SEO and indexing set up from day one",
     ],
     detail: "Built for search and speed.",
   },
@@ -73,10 +49,8 @@ const process = [
     title: "Manage\nand grow.",
     copy: "We use clicks and sales to see which products earn their place. New recommendations get visibility, and proven performers stay easy to find. We keep products current and review partner rates as your shop grows.",
     points: [
-      "Analytics guide product placement",
-      "New mentions and older favourites work together",
-      "Products and partner rates kept under review",
-      "Your own live dashboard, open any time",
+      "Products and placement reviewed regularly",
+      "A live dashboard of your clicks and earnings",
     ],
     detail: "We run it from here.",
   },
@@ -107,9 +81,6 @@ export default function Home() {
               aria-label="Main navigation"
               id="main-navigation"
             >
-              <a href="#approach" onClick={closeMenu}>
-                How it works
-              </a>
               <a href="#process" onClick={closeMenu}>
                 What we do
               </a>
@@ -157,10 +128,6 @@ export default function Home() {
                 We build and run an affiliate shop for your channel at no cost to
                 you. We are paid a share of what it earns.
               </p>
-              <p className="hero-secondary">
-                One place for the products you recommend. An income that can
-                keep working between posts.
-              </p>
               <div className="hero-actions">
                 <a href="#approach" className="hero-explore">
                   See how it works
@@ -184,24 +151,10 @@ export default function Home() {
             </div>
             <Storefront />
           </div>
-          <div className="hero-foot">
-            <span>FOR YOUTUBERS AND INFLUENCERS</span>
-            <span className="hero-foot-right">
-              UK BASED
-              <MoveUpRight size={16} />
-            </span>
-          </div>
         </section>
       </div>
 
       <main id="main">
-        <div className="statement-band">
-          <div className="shell">
-            <span>One link in your bio.</span>
-            <em>Every product you recommend, in one place.</em>
-            <ArrowUpRight aria-hidden="true" />
-          </div>
-        </div>
         <section className="compound-section" id="approach">
           <div className="shell">
             <div className="compound-layout">
@@ -227,7 +180,7 @@ export default function Home() {
                   latest product.
                 </p>
                 <a className="text-link" href="#process">
-                  How it works
+                  See the three stages
                   <ArrowUpRight size={18} />
                 </a>
               </div>
@@ -256,7 +209,7 @@ export default function Home() {
                   </div>
                   <span className="selling">
                     <i />
-                    Still listed
+                    Still live
                   </span>
                 </div>
                 <div className="recommendation">
@@ -294,61 +247,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="comparison-section">
-          <div className="shell comparison-layout">
-            <div className="comparison-intro">
-              <SectionLabel number="02">
-                WHO DOES WHAT
-              </SectionLabel>
-              <h2>
-                Who does
-                <br />
-                <em>what.</em>
-              </h2>
-              <p>
-                You stay in charge of your channel and your name. We do the rest
-                of the work.
-              </p>
-            </div>
-            <div className="comparison-table">
-              <div className="comparison-column ordinary">
-                <div className="comparison-title">
-                  <span className="comparison-kicker">
-                    YOUR PART
-                  </span>
-                  <h3>
-                    What you
-                    <br />
-                    do.
-                  </h3>
-                </div>
-                {comparisons.map(([ordinary]) => (
-                  <div className="comparison-row" key={ordinary}>
-                    <span className="neutral-bullet" />
-                    {ordinary}
-                  </div>
-                ))}
-              </div>
-              <div className="comparison-column creator">
-                <div className="comparison-title">
-                  <span className="comparison-kicker">OUR PART</span>
-                  <h3>
-                    What we
-                    <br />
-                    <em>do.</em>
-                    <ArrowUpRight size={28} />
-                  </h3>
-                </div>
-                {comparisons.map(([, creator]) => (
-                  <div className="comparison-row" key={creator}>
-                    <Check size={15} />
-                    {creator}
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
 
         <section className="process-section" id="process">
           <div className="shell">
@@ -364,7 +262,7 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                Where a brand runs an affiliate programme, we get you on it. Where it doesn’t, we approach the brand directly. We also contact brands that fit your channel about paid partnerships and product deals, and handle them from first email to signed agreement, if we can land them. You approve everything.
+                We add brands with affiliate programmes to your shop. We also contact brands that fit your channel about paid partnerships and product deals, if we can land them. You approve everything.
               </p>
             </div>
             <div className="process-list">
@@ -415,9 +313,6 @@ export default function Home() {
                 <br />
                 <em>We run the shop.</em>
               </h2>
-              <p>
-                What stays with you, and what stays with us.
-              </p>
               <div className="ownership-mark" aria-hidden="true">
                 <KeyRound size={32} />
                 <span>
@@ -441,14 +336,7 @@ export default function Home() {
                 <p>
                   <strong>We own the site, and you can buy it.</strong> We build,
                   host and manage the shop. If you ever want to take it over, you
-                  can buy it from us on the terms in the agreement.
-                </p>
-              </div>
-              <div>
-                <span>03</span>
-                <p>
-                  <strong>You decide what carries your name.</strong> Nothing goes
-                  in your shop that you wouldn’t stand behind.
+                  can buy it from us on terms agreed up front.
                 </p>
               </div>
               <p className="ownership-note">
@@ -490,7 +378,7 @@ export default function Home() {
                 </p>
               </article>
               <article className="price-panel">
-                <span className="price-label">MONTHLY AGENCY FEE</span>
+                <span className="price-label">MONTHLY FEE</span>
                 <strong className="price-figure">
                   £0<span>monthly</span>
                 </strong>
@@ -517,7 +405,7 @@ export default function Home() {
             </div>
             <div className="pricing-bottom">
               <p>
-                Domain and hosting for the shop are covered in the agreement.
+                We pay for the domain and hosting of the shop.
               </p>
             </div>
           </div>
@@ -577,7 +465,6 @@ export default function Home() {
         <div className="shell footer-bottom">
           <span>© {new Date().getFullYear()} CreatorYield</span>
           <a className="footer-email" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">{contactEmail}</a>
-          <span>Free to build. Paid from what it earns.</span>
         </div>
       </footer>
       <EmailContactDialog open={contactOpen} onOpenChange={setContactOpen} />
