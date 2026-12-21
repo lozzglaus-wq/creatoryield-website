@@ -12,7 +12,7 @@ import {
   Play,
 } from "lucide-react";
 import { Brand, SectionLabel } from "../components/creatoryield/Brand";
-import Storefront, {
+import {
   productImages,
 } from "../components/creatoryield/Storefront";
 import EmailContactDialog, {
@@ -149,7 +149,6 @@ export default function Home() {
                 </span>
               </div>
             </div>
-            <Storefront />
           </div>
         </section>
       </div>
