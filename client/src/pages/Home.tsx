@@ -339,8 +339,8 @@ export default function Home() {
                 </p>
               </div>
               <p className="ownership-note">
-                The split, your dashboard access and the buy-out terms are agreed
-                in writing before we build.
+                The split and the buy-out terms are agreed in writing before we
+                build.
               </p>
             </div>
           </div>
@@ -420,10 +420,10 @@ export default function Home() {
                 <em>CreatorYield.</em>
               </h2>
               <p>
-                I have a background in sales, marketing and web design. I started
-                CreatorYield because many creators recommend products to large
-                audiences and earn very little from it. I build and run the
-                shops, so creators can keep making content.
+                I live on the coast in Wales and I’m into fishing, campervanning and
+                motocross. I used to ride regularly on a friend’s YouTube
+                channel, which is where I first took an interest in how
+                creators earn.
               </p>
             </div>
           </div>
