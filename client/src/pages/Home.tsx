@@ -448,6 +448,16 @@ export default function Home() {
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
             </div>
+            <div className="closing-website">
+              <p>
+                <strong>Want your own website built?</strong>
+                <span>Website builds from £250, handed over to you.</span>
+              </p>
+              <a className="action action-outline" href="/website-builds/">
+                See website builds
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+            </div>
           </div>
         </section>
       </main>
@@ -455,10 +465,6 @@ export default function Home() {
         <div className="shell footer-main">
           <Brand light />
           <p>Affiliate shops for creators.</p>
-          <a href="/website-builds/">
-            Want your own website built?
-            <ArrowUpRight size={15} />
-          </a>
           <a href="#hero-title">
             Back to top
             <ArrowUpRight size={15} />
