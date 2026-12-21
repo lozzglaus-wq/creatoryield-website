@@ -457,7 +457,7 @@ export default function Home() {
           <Brand light />
           <p>Affiliate shops for creators.</p>
           <a href="/website-builds/">
-            Just want a paid site build?
+            Want your own website built?
             <ArrowUpRight size={15} />
           </a>
           <a href="#hero-title">
