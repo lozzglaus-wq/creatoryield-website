@@ -423,9 +423,8 @@ export default function Home() {
                 I live on the coast in Wales and I’m into fishing, campervanning and
                 motocross. I used to ride regularly on a friend’s YouTube
                 channel, Midwest MX, which is where I first took an interest in
-                how creators earn. I now run a few online businesses and rent
-                out holiday homes. I build and run the shops myself, so
-                creators can keep making content.
+                how creators earn. I build and run the shops myself, so creators
+                can keep making content.
               </p>
             </div>
           </div>
