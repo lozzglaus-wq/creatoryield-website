@@ -24,22 +24,18 @@ import EmailContactDialog, {
 const comparisons = [
   [
     "Make your videos and posts",
-    "Research your channel and audience",
+    "Build and run your shop",
   ],
   [
-    "Tell us what you use and what you’d stand behind",
-    "Plan the products and build your shop, free",
+    "Tell us what you’d stand behind",
+    "Plan the products around your channel",
   ],
   [
-    "Approve every product that carries your name",
-    "Approach brands for you and keep your links live",
+    "Approve every product",
+    "Contact brands on your behalf",
   ],
   [
-    "Check your live dashboard any time",
-    "Keep improving the shop using clicks and sales",
-  ],
-  [
-    "Keep earning from your own links",
+    "Keep your own links and earnings",
     "Share what the shop earns, on a split agreed up front",
   ],
 ];
@@ -49,7 +45,7 @@ const process = [
     number: "01",
     icon: Search,
     title: "Research\nand plan.",
-    copy: "We study your social media and your audience, then listen. You tell us what you use, what you’d stand behind and what you won’t touch. Together, we plan a shop around products your audience has a reason to buy.",
+    copy: "We study your channel and audience, then listen. You tell us what you use and what you won’t touch. Together we plan a shop around products your audience has a reason to buy.",
     points: [
       "Channel and audience research",
       "Your approval on the product selection",
@@ -75,7 +71,7 @@ const process = [
     number: "03",
     icon: ChartNoAxesCombined,
     title: "Manage\nand grow.",
-    copy: "We use analytics to see which products earn their place. New recommendations get visibility, and proven performers stay easy to find. We read the data to adjust the layout, keep products current and review partner rates as your shop grows, and you see the same picture any time on your own live dashboard.",
+    copy: "We use clicks and sales to see which products earn their place. New recommendations get visibility, and proven performers stay easy to find. We keep products current and review partner rates as your shop grows.",
     points: [
       "Analytics guide product placement",
       "New mentions and older favourites work together",
@@ -158,10 +154,8 @@ export default function Home() {
           <div className="hero-lower">
             <div className="hero-copy">
               <p className="hero-description">
-                We study your channel and audience, build your shop at no cost to
-                you, then keep it working with clicks and sales. Your own links
-                stay yours. We approach brands for you and share what the shop
-                earns, on a split agreed with you.
+                We build and run an affiliate shop for your channel at no cost to
+                you. We are paid a share of what it earns.
               </p>
               <p className="hero-secondary">
                 One place for the products you recommend. An income that can
@@ -191,9 +185,9 @@ export default function Home() {
             <Storefront />
           </div>
           <div className="hero-foot">
-            <span>UK BASED</span>
+            <span>FOR YOUTUBERS AND INFLUENCERS</span>
             <span className="hero-foot-right">
-              NO SETUP FEE. NO MONTHLY FEE.
+              UK BASED
               <MoveUpRight size={16} />
             </span>
           </div>
@@ -294,9 +288,7 @@ export default function Home() {
               <p>
                 <strong>How the earnings work.</strong> When someone buys
                 through a tracked link in your shop, a qualifying sale can earn
-                commission. Links you already have keep paying you in full. We
-                manage the products, placement and the brands we approach for
-                you.
+                commission.
               </p>
             </div>
           </div>
@@ -314,9 +306,8 @@ export default function Home() {
                 <em>what.</em>
               </h2>
               <p>
-                You stay in charge of your channel and your name. We handle the
-                research, the build and the running of the shop, and we only
-                earn when it does.
+                You stay in charge of your channel and your name. We do the rest
+                of the work.
               </p>
             </div>
             <div className="comparison-table">
@@ -373,7 +364,7 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                We do the research, build the shop and look after everything after. Where a brand runs an affiliate programme, we get you on it. Where they don't, or where we think you deserve a better rate, we go direct and negotiate. We keep every link live, swap in better deals and add new gear as you feature it. We also approach brands that fit your channel about paid partnerships and product deals, and we handle them from first email to signed agreement. Anything you land yourself stays yours. Your own links keep paying you in full, and the split on the rest is agreed with you before we build. You shape the plan and approve everything. Then you carry on creating.
+                Where a brand runs an affiliate programme, we get you on it. Where it doesn’t, we approach the brand directly. We also contact brands that fit your channel about paid partnerships and product deals, and handle them from first email to signed agreement, if we can land them. You approve everything.
               </p>
             </div>
             <div className="process-list">
@@ -425,15 +416,14 @@ export default function Home() {
                 <em>We run the shop.</em>
               </h2>
               <p>
-                We build and run the shop. It’s free to you, and the split is
-                agreed with you.
+                What stays with you, and what stays with us.
               </p>
               <div className="ownership-mark" aria-hidden="true">
                 <KeyRound size={32} />
                 <span>
-                  YOUR LINKS
+                  AGREED IN
                   <br />
-                  STAY YOURS
+                  WRITING
                 </span>
               </div>
             </div>
@@ -457,22 +447,13 @@ export default function Home() {
               <div>
                 <span>03</span>
                 <p>
-                  <strong>You decide what carries your name.</strong> We plan
-                  the products with you. Nothing belongs in your shop that you
-                  wouldn’t stand behind.
-                </p>
-              </div>
-              <div>
-                <span>04</span>
-                <p>
-                  <strong>It’s in writing before we start.</strong> The split,
-                  dashboard access and buy-out terms are agreed before the
-                  build.
+                  <strong>You decide what carries your name.</strong> Nothing goes
+                  in your shop that you wouldn’t stand behind.
                 </p>
               </div>
               <p className="ownership-note">
-                The split is agreed with each creator, based on channel size,
-                audience and niche, so it’s worth it for both of us.
+                The split, your dashboard access and the buy-out terms are agreed
+                in writing before we build.
               </p>
             </div>
           </div>
@@ -494,8 +475,7 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                No setup fee and no monthly fee. We are paid a share of what the
-                shop earns.
+                We are paid a share of what the shop earns, and nothing else.
               </p>
             </div>
             <div className="pricing-panels">
@@ -506,7 +486,7 @@ export default function Home() {
                 </strong>
                 <h3>From research to launch.</h3>
                 <p>
-                  We cover the channel research, product plan and full shop build.
+                  We cover the research, plan and build.
                 </p>
               </article>
               <article className="price-panel">
@@ -516,8 +496,7 @@ export default function Home() {
                 </strong>
                 <h3>No monthly fees.</h3>
                 <p>
-                  You never pay us to keep the shop running. We're only paid from
-                  what it earns.
+                  Running the shop costs you nothing.
                 </p>
               </article>
               <article className="price-panel price-share">
@@ -532,15 +511,13 @@ export default function Home() {
                 </h3>
                 <p>
                   Based on channel size, audience and niche, so it’s worth it for
-                  both of us. Your own links are always 100% yours.
+                  both of us.
                 </p>
               </article>
             </div>
             <div className="pricing-bottom">
               <p>
-                We build and run the site, so the domain and hosting are covered in
-                the agreement. Your split, dashboard access and buy-out terms are
-                set out in writing before launch, so there are no surprises.
+                Domain and hosting for the shop are covered in the agreement.
               </p>
             </div>
           </div>
