@@ -456,6 +456,10 @@ export default function Home() {
         <div className="shell footer-main">
           <Brand light />
           <p>Affiliate shops for creators.</p>
+          <a href="/website-builds/">
+            Just want a paid site build?
+            <ArrowUpRight size={15} />
+          </a>
           <a href="#hero-title">
             Back to top
             <ArrowUpRight size={15} />
