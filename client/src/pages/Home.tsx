@@ -23,20 +23,24 @@ import EmailContactDialog, {
 
 const comparisons = [
   [
-    "Charges a setup fee, and often a monthly retainer",
-    "Free to you to build, with no monthly fee",
+    "Make your videos and posts",
+    "Research your channel and audience",
   ],
   [
-    "Gets paid whether your shop earns or not",
-    "Earns only when your shop earns",
+    "Tell us what you use and what you’d stand behind",
+    "Plan the products and build your shop, free",
   ],
   [
-    "Products chosen around a single brief",
-    "Products planned around your audience and approved by you",
+    "Approve every product that carries your name",
+    "Approach brands for you and keep your links live",
   ],
   [
-    "Hands over a finished job",
-    "Keeps running and improving your shop, with a live dashboard",
+    "Check your live dashboard any time",
+    "Keep improving the shop using clicks and sales",
+  ],
+  [
+    "Keep earning from your own links",
+    "Share what the shop earns, on a split agreed up front",
   ],
 ];
 
@@ -302,32 +306,31 @@ export default function Home() {
           <div className="shell comparison-layout">
             <div className="comparison-intro">
               <SectionLabel number="02">
-                HOW ARE WE PAID?
+                WHO DOES WHAT
               </SectionLabel>
               <h2>
-                The difference
+                You create.
                 <br />
-                is who we
+                We do
                 <br />
-                <em>share with.</em>
+                <em>the rest.</em>
               </h2>
               <p>
-                Most service providers are paid whatever your shop earns. We're
-                your partner, so we only do well when you do. That changes what
-                we prioritise, which products we choose and how we measure the
-                work.
+                You stay in charge of your channel and your name. We handle the
+                research, the build and the running of the shop, and we only
+                earn when it does.
               </p>
             </div>
             <div className="comparison-table">
               <div className="comparison-column ordinary">
                 <div className="comparison-title">
                   <span className="comparison-kicker">
-                    A TYPICAL SERVICE PROVIDER
+                    YOUR PART
                   </span>
                   <h3>
-                    Paid by you,
+                    What you
                     <br />
-                    whatever happens.
+                    do.
                   </h3>
                 </div>
                 {comparisons.map(([ordinary]) => (
@@ -339,11 +342,11 @@ export default function Home() {
               </div>
               <div className="comparison-column creator">
                 <div className="comparison-title">
-                  <span className="comparison-kicker">CREATORYIELD</span>
+                  <span className="comparison-kicker">OUR PART</span>
                   <h3>
-                    Growing
+                    What we
                     <br />
-                    <em>with you.</em>
+                    <em>do.</em>
                     <ArrowUpRight size={28} />
                   </h3>
                 </div>
