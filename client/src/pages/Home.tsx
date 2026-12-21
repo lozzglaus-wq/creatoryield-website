@@ -441,8 +441,8 @@ export default function Home() {
             </div>
             <div className="closing-bottom">
               <p>
-                Send us your channel link and we’ll tell you whether a shop
-                would suit it.
+                Send us a link to your social media. We’ll take a look and come
+                back to you.
               </p>
               <a className="action" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">
                 Get in touch
