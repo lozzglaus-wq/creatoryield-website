@@ -420,10 +420,12 @@ export default function Home() {
                 <em>CreatorYield.</em>
               </h2>
               <p>
-                I have a background in sales, marketing and web design. I started
-                CreatorYield because many creators recommend products to large
-                audiences and earn very little from it. I build and run the
-                shops, so creators can keep making content.
+                I live on the coast in Wales and I’m into fishing, campervanning and
+                motocross. I used to ride regularly on a friend’s YouTube
+                channel, Midwest MX, which is where I first took an interest in
+                how creators earn. I now run a few online businesses and rent
+                out holiday homes. I build and run the shops myself, so
+                creators can keep making content.
               </p>
             </div>
           </div>
