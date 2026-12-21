@@ -23,20 +23,20 @@ import EmailContactDialog, {
 
 const comparisons = [
   [
-    "Represents the brand commissioning the work",
-    "Represents you, the creator",
+    "Charges a setup fee, and often a monthly retainer",
+    "Free to you to build, with no monthly fee",
   ],
   [
-    "Success measured against the brand’s brief",
-    "Success measured by your shop’s earnings",
+    "Gets paid whether your shop earns or not",
+    "Earns only when your shop earns",
   ],
   [
-    "Promotes products chosen for a campaign",
-    "Plans products around your audience and your choices",
+    "Products chosen around a single brief",
+    "Products planned around your audience and approved by you",
   ],
   [
-    "Built around the campaign relationship",
-    "An ongoing shop and partnership you own",
+    "Hands over a finished job",
+    "Keeps running and improving your shop, with a live dashboard",
   ],
 ];
 
@@ -57,7 +57,7 @@ const process = [
     number: "02",
     icon: Layers3,
     title: "Build\nyour shop.",
-    copy: "We turn the plan into a high quality website on your own domain, properly coded and designed around your channel and personality, so it feels like yours rather than a template. Every page makes browsing easy and helps Google understand and rank your site, with responsive layouts, clear structure and technical SEO from the start. Your recommendations get a permanent home that can attract visitors and earn on days you don't post.",
+    copy: "We turn the plan into a high quality website on a domain set up for your channel, properly coded and designed around your channel and personality, so it feels like yours rather than a template. Every page makes browsing easy and helps Google understand and rank your site, with responsive layouts, clear structure and technical SEO from the start. Your recommendations get a permanent home that can attract visitors and earn on days you don't post.",
     points: [
       "Fast loading, properly coded pages",
       "Responsive on phone, tablet and desktop",
@@ -144,19 +144,20 @@ export default function Home() {
             </span>
           </div>
           <h1 id="hero-title">
-            Most agencies work
-            <br /> for brands.{" "}
+            Your shop, built free.
+            <br /> We run it.{" "}
             <em>
-              We work
-              <br className="mobile-break" /> for you.
+              We share
+              <br className="mobile-break" /> what it earns.
             </em>
           </h1>
           <div className="hero-lower">
             <div className="hero-copy">
               <p className="hero-description">
-                We study your social media, work out what your audience is likely to
-                buy and build your own shop around it. Then we use clicks and
-                sales to keep your best earners in view.
+                We study your channel and audience, build your shop at no cost to
+                you, then keep it working with clicks and sales. Your own links
+                stay yours. We approach brands for you and share what the shop
+                earns, on a split agreed with you.
               </p>
               <p className="hero-secondary">
                 One place for the products you recommend. An income that can
@@ -171,15 +172,15 @@ export default function Home() {
               <div className="hero-assurances">
                 <span>
                   <Check size={13} />
-                  £300 setup
+                  Free to build
                 </span>
                 <span>
                   <Check size={13} />
-                  £0 monthly agency fee
+                  £0 monthly fee
                 </span>
                 <span>
                   <Check size={13} />
-                  You own it
+                  Your links stay yours
                 </span>
               </div>
             </div>
@@ -288,9 +289,10 @@ export default function Home() {
               </span>
               <p>
                 <strong>How the earnings work.</strong> When someone buys
-                through a tracked partner link in your shop, a qualifying sale
-                can earn commission. We manage the products, placement and
-                partner opportunities.
+                through a tracked link in your shop, a qualifying sale can earn
+                commission. Links you already have keep paying you in full. We
+                manage the products, placement and the brands we approach for
+                you.
               </p>
             </div>
           </div>
@@ -300,31 +302,32 @@ export default function Home() {
           <div className="shell comparison-layout">
             <div className="comparison-intro">
               <SectionLabel number="02">
-                WHOSE SIDE IS YOUR AGENCY ON?
+                HOW ARE WE PAID?
               </SectionLabel>
               <h2>
                 The difference
                 <br />
                 is who we
                 <br />
-                <em>answer to.</em>
+                <em>share with.</em>
               </h2>
               <p>
-                A brand hires an agency to deliver its campaign. You hire us to
-                grow your earnings. That changes what we prioritise, which
-                products we choose and how we measure the work.
+                Most service providers are paid whatever your shop earns. We're
+                your partner, so we only do well when you do. That changes what
+                we prioritise, which products we choose and how we measure the
+                work.
               </p>
             </div>
             <div className="comparison-table">
               <div className="comparison-column ordinary">
                 <div className="comparison-title">
                   <span className="comparison-kicker">
-                    A BRAND COMMISSIONED AGENCY
+                    A TYPICAL SERVICE PROVIDER
                   </span>
                   <h3>
-                    Working for
+                    Paid by you,
                     <br />
-                    the brand.
+                    whatever happens.
                   </h3>
                 </div>
                 {comparisons.map(([ordinary]) => (
@@ -338,9 +341,9 @@ export default function Home() {
                 <div className="comparison-title">
                   <span className="comparison-kicker">CREATORYIELD</span>
                   <h3>
-                    Working
+                    Growing
                     <br />
-                    <em>for you.</em>
+                    <em>with you.</em>
                     <ArrowUpRight size={28} />
                   </h3>
                 </div>
@@ -369,7 +372,7 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                We do the research, build the shop and look after everything after. Where a brand runs an affiliate programme, we get you on it. Where they don't, or where we think you deserve a better rate, we go direct and negotiate. We keep every link live, swap in better deals and add new gear as you feature it. And we go out and knock on doors for you. We approach brands that fit your channel about paid partnerships and product deals, and we handle them from first email to signed agreement. On a brand deal we never take more than 15%, and you only ever share on deals we bring to you. Anything you land yourself stays entirely yours, and any paid links you already have, or get in future, can go straight on your shop with nothing taken by us. You shape the plan and approve everything. Then you carry on creating.
+                We do the research, build the shop and look after everything after. Where a brand runs an affiliate programme, we get you on it. Where they don't, or where we think you deserve a better rate, we go direct and negotiate. We keep every link live, swap in better deals and add new gear as you feature it. We also approach brands that fit your channel about paid partnerships and product deals, and we handle them from first email to signed agreement. Anything you land yourself stays yours. Your own links keep paying you in full, and the split on the rest is agreed with you before we build. You shape the plan and approve everything. Then you carry on creating.
               </p>
             </div>
             <div className="process-list">
@@ -414,22 +417,22 @@ export default function Home() {
             <div className="ownership-title">
               <SectionLabel number="04">YOURS MEANS YOURS</SectionLabel>
               <h2>
-                You own it.
+                Your links
                 <br />
-                <em>We just run it.</em>
+                stay yours.
+                <br />
+                <em>We run the shop.</em>
               </h2>
               <p>
-                We’re your commercial partner, not the landlord of your
-                business.
+                We’re your growth partner, not a landlord. Free to you, with the
+                split agreed with you.
               </p>
               <div className="ownership-mark" aria-hidden="true">
                 <KeyRound size={32} />
                 <span>
-                  CREATOR OWNED
+                  YOUR LINKS
                   <br />
-                  WHEN YOU BUILD
-                  <br />
-                  WITH US
+                  STAY YOURS
                 </span>
               </div>
             </div>
@@ -437,16 +440,17 @@ export default function Home() {
               <div>
                 <span>01</span>
                 <p>
-                  <strong>Your domain is in your name.</strong> The domain,
-                  site, brand and content belong to you, not CreatorYield.
+                  <strong>Your own links are yours.</strong> Anything you
+                  already earn from, like your Amazon or partner links, keeps
+                  paying you in full.
                 </p>
               </div>
               <div>
                 <span>02</span>
                 <p>
-                  <strong>The website goes with you.</strong> If we stop working
-                  together, you keep your site, domain and content. The
-                  handover is covered in our agreement.
+                  <strong>We own the site, and you can buy it.</strong> We build,
+                  host and manage the shop. If you ever want to take it over, you
+                  can buy it from us on the terms in the agreement.
                 </p>
               </div>
               <div>
@@ -460,14 +464,14 @@ export default function Home() {
               <div>
                 <span>04</span>
                 <p>
-                  <strong>It’s in writing before we start.</strong> Ownership,
-                  responsibilities and the revenue split are agreed before the
+                  <strong>It’s in writing before we start.</strong> The split,
+                  dashboard access and buy-out terms are agreed before the
                   build.
                 </p>
               </div>
               <p className="ownership-note">
-                Ownership applies to the paid £300 build. Free builds are
-                offered on different terms, set out in your agreement.
+                The split is agreed with each creator, based on channel size,
+                audience and niche, so it’s worth it for both of us.
               </p>
             </div>
           </div>
@@ -481,7 +485,7 @@ export default function Home() {
                   THE NUMBERS, WITHOUT THE SMALL PRINT GAME
                 </SectionLabel>
                 <h2>
-                  One setup fee.
+                  Free to build.
                   <br />
                   Then we earn
                   <br />
@@ -489,19 +493,19 @@ export default function Home() {
                 </h2>
               </div>
               <p>
-                No monthly fees. Our income grows only when yours does, which
-                is why we never stop improving your shop. You keep at least 75%.
+                No setup fee and no monthly fee. We earn only when your shop
+                does, which is why we keep improving it.
               </p>
             </div>
             <div className="pricing-panels">
               <article className="price-panel">
                 <span className="price-label">SETUP</span>
                 <strong className="price-figure">
-                  £300<span>once</span>
+                  £0<span>to you</span>
                 </strong>
                 <h3>From research to launch.</h3>
                 <p>
-                  Covers the channel research, product plan and full shop build.
+                  We cover the channel research, product plan and full shop build.
                 </p>
               </article>
               <article className="price-panel">
@@ -511,34 +515,31 @@ export default function Home() {
                 </strong>
                 <h3>No monthly fees.</h3>
                 <p>
-                  We're paid from what your shop earns, so we're always working
-                  to make it earn more.
+                  You never pay us to keep the shop running. We're only paid from
+                  what it earns.
                 </p>
               </article>
               <article className="price-panel price-share">
                 <span className="price-label">
-                  REVENUE SHARE
+                  YOUR SPLIT
                   <ArrowUpRight size={23} />
                 </span>
                 <h3>
-                  You keep <br />
-                  at least <br />
-                  <em>75%.</em>
+                  Agreed with you,
+                  <br />
+                  <em>up front.</em>
                 </h3>
                 <p>
-                  Your split starts at a 75% floor and is agreed with you before
-                  we build, based on your audience and niche. On brand deals we
-                  bring you, you keep at least 85%
+                  Based on channel size, audience and niche, so it’s worth it for
+                  both of us. Your own links are always 100% yours.
                 </p>
               </article>
             </div>
             <div className="pricing-bottom">
               <p>
-                Because the site is yours on the £300 build, the domain and hosting are in your
-                name. We can set them up and manage them for you, with the small
-                yearly cost taken from your earnings at cost, or you can pay the
-                provider directly. Either way, everything is set out before
-                launch so there are no surprises.
+                We build and run the site, so the domain and hosting are covered in
+                the agreement. Your split, dashboard access and buy-out terms are
+                set out in writing before launch, so there are no surprises.
               </p>
             </div>
           </div>
@@ -561,8 +562,8 @@ export default function Home() {
                 to build and how creators think, I knew I could help change
                 that. Creators already do the hard part: earning people's
                 attention and trust. I wanted to give them the commercial
-                support to get more from it, without handing over their
-                business.
+                support to get more from it, while their channel and brand stay
+                theirs.
               </p>
             </div>
           </div>
