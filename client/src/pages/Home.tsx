@@ -55,7 +55,7 @@ const process = [
       "Your approval on the product selection",
       "A product plan with a commercial purpose",
     ],
-    detail: "It starts with you.",
+    detail: "Based on your input.",
   },
   {
     number: "02",
@@ -69,7 +69,7 @@ const process = [
       "Technical SEO, indexing setup and metadata",
       "Page speed tuned for visitors and search performance",
     ],
-    detail: "Designed to sell. Built properly.",
+    detail: "Built for search and speed.",
   },
   {
     number: "03",
@@ -82,7 +82,7 @@ const process = [
       "Products and partner rates kept under review",
       "Your own live dashboard, open any time",
     ],
-    detail: "You create. We run the shop.",
+    detail: "We run it from here.",
   },
 ];
 
@@ -112,13 +112,13 @@ export default function Home() {
               id="main-navigation"
             >
               <a href="#approach" onClick={closeMenu}>
-                Why it works
+                How it works
               </a>
               <a href="#process" onClick={closeMenu}>
                 What we do
               </a>
               <a href="#pricing" onClick={closeMenu}>
-                The numbers
+                Costs
               </a>
             </nav>
             <div className="header-controls">
@@ -141,18 +141,18 @@ export default function Home() {
         <section className="hero shell" aria-labelledby="hero-title">
           <div className="hero-topline">
             <p className="eyebrow">
-              <span className="small-dot" /> IN THE CREATOR’S CORNER
+              <span className="small-dot" /> FOR UK YOUTUBERS AND INFLUENCERS
             </p>
             <span className="hero-edition">
-              CREATOR COMMERCE, DONE PROPERLY
+              AFFILIATE SHOPS FOR CREATORS
             </span>
           </div>
           <h1 id="hero-title">
-            Your shop, built free.
-            <br /> We run it.{" "}
+            A free affiliate shop
+            <br /> for your channel.{" "}
             <em>
-              We share
-              <br className="mobile-break" /> what it earns.
+              We build it,
+              <br className="mobile-break" /> run it and share the earnings.
             </em>
           </h1>
           <div className="hero-lower">
@@ -191,9 +191,9 @@ export default function Home() {
             <Storefront />
           </div>
           <div className="hero-foot">
-            <span>FOR YOUTUBERS & INFLUENCERS</span>
+            <span>UK BASED</span>
             <span className="hero-foot-right">
-              YOUR RECOMMENDATIONS. YOUR RETURN.
+              NO SETUP FEE. NO MONTHLY FEE.
               <MoveUpRight size={16} />
             </span>
           </div>
@@ -203,8 +203,8 @@ export default function Home() {
       <main id="main">
         <div className="statement-band">
           <div className="shell">
-            <span>Your content moves on.</span>
-            <em>Your shop keeps working.</em>
+            <span>One link in your bio.</span>
+            <em>Every product you recommend, in one place.</em>
             <ArrowUpRight aria-hidden="true" />
           </div>
         </div>
@@ -213,27 +213,27 @@ export default function Home() {
             <div className="compound-layout">
               <div className="compound-copy">
                 <SectionLabel number="01">
-                  ONE MENTION. MORE THAN ONE MOMENT.
+                  ONE SHOP LINK
                 </SectionLabel>
                 <h2>
-                  Last spring’s favourite.
+                  Old recommendations
                   <br />
-                  This week’s find.
+                  stay easy to find.
                   <br />
-                  <em>Both in the same shop.</em>
+                  <em>New ones go in the same shop.</em>
                 </h2>
                 <p>
-                  The camera you raved about last spring can still be quietly
-                  selling when you share your new headphones. New attention
-                  doesn’t have to replace the old opportunity.
+                  A product linked in one video description is hard to find once
+                  that video is old. A shop gives each product a permanent page,
+                  so older recommendations can still earn commission.
                 </p>
                 <p>
-                  Your shop is one permanent destination in your bio, channel
-                  and descriptions. Every mention can bring people to the whole
-                  collection, not just the latest product.
+                  You put one link in your bio, channel and descriptions. Each
+                  mention can send people to the whole collection, not just the
+                  latest product.
                 </p>
                 <a className="text-link" href="#process">
-                  Here’s how we build it
+                  How it works
                   <ArrowUpRight size={18} />
                 </a>
               </div>
@@ -257,12 +257,12 @@ export default function Home() {
                   </div>
                   <div className="recommendation-info">
                     <span className="timeline-date">LAST SPRING</span>
-                    <h3>The camera you swear by</h3>
-                    <p>Still part of your collection.</p>
+                    <h3>Camera recommended last spring</h3>
+                    <p>Still listed in your shop.</p>
                   </div>
                   <span className="selling">
                     <i />
-                    Still earning
+                    Still listed
                   </span>
                 </div>
                 <div className="recommendation">
@@ -277,8 +277,8 @@ export default function Home() {
                   </div>
                   <div className="recommendation-info">
                     <span className="timeline-date">THIS WEEK</span>
-                    <h3>Your new everyday favourite</h3>
-                    <p>New attention. Same destination.</p>
+                    <h3>Headphones from this week’s video</h3>
+                    <p>Added to the same shop.</p>
                   </div>
                   <span className="selling new">
                     <i />
@@ -309,11 +309,9 @@ export default function Home() {
                 WHO DOES WHAT
               </SectionLabel>
               <h2>
-                You create.
+                Who does
                 <br />
-                We do
-                <br />
-                <em>the rest.</em>
+                <em>what.</em>
               </h2>
               <p>
                 You stay in charge of your channel and your name. We handle the
@@ -366,12 +364,12 @@ export default function Home() {
             <div className="process-heading">
               <div>
                 <SectionLabel number="03">
-                  A PLAN. A BUILD. AN ONGOING PARTNERSHIP.
+                  THREE STAGES
                 </SectionLabel>
                 <h2>
-                  Not just built.
+                  Plan, build,
                   <br />
-                  <em>Built to be managed.</em>
+                  <em>then run it.</em>
                 </h2>
               </div>
               <p>
@@ -418,7 +416,7 @@ export default function Home() {
         <section className="ownership-section" id="ownership">
           <div className="shell ownership-layout">
             <div className="ownership-title">
-              <SectionLabel number="04">YOURS MEANS YOURS</SectionLabel>
+              <SectionLabel number="04">YOUR LINKS</SectionLabel>
               <h2>
                 Your links
                 <br />
@@ -427,8 +425,8 @@ export default function Home() {
                 <em>We run the shop.</em>
               </h2>
               <p>
-                We’re your growth partner, not a landlord. Free to you, with the
-                split agreed with you.
+                We build and run the shop. It’s free to you, and the split is
+                agreed with you.
               </p>
               <div className="ownership-mark" aria-hidden="true">
                 <KeyRound size={32} />
@@ -485,19 +483,19 @@ export default function Home() {
             <div className="pricing-heading">
               <div>
                 <SectionLabel number="05">
-                  THE NUMBERS, WITHOUT THE SMALL PRINT GAME
+                  COSTS AND SPLIT
                 </SectionLabel>
                 <h2>
                   Free to build.
                   <br />
-                  Then we earn
+                  Paid from
                   <br />
-                  <em>when you do.</em>
+                  <em>what it earns.</em>
                 </h2>
               </div>
               <p>
-                No setup fee and no monthly fee. We earn only when your shop
-                does, which is why we keep improving it.
+                No setup fee and no monthly fee. We are paid a share of what the
+                shop earns.
               </p>
             </div>
             <div className="pricing-panels">
@@ -551,22 +549,17 @@ export default function Home() {
         <section className="founder-section" id="founder">
           <div className="shell founder-layout">
             <div className="founder-copy">
-              <SectionLabel number="06">BUILT FROM THE INSIDE</SectionLabel>
+              <SectionLabel number="06">ABOUT</SectionLabel>
               <h2>
-                Good creators.
+                Who runs
                 <br />
-                <em>Missed opportunities.</em>
+                <em>CreatorYield.</em>
               </h2>
               <p>
-                I've got a background in sales, marketing and web design, and
-                I've spent a lot of time understanding how creators actually
-                earn. I started CreatorYield because I kept watching talented
-                people leave good money on the table. Knowing how to sell, how
-                to build and how creators think, I knew I could help change
-                that. Creators already do the hard part: earning people's
-                attention and trust. I wanted to give them the commercial
-                support to get more from it, while their channel and brand stay
-                theirs.
+                I have a background in sales, marketing and web design. I started
+                CreatorYield because many creators recommend products to large
+                audiences and earn very little from it. I build and run the
+                shops, so creators can keep making content.
               </p>
             </div>
           </div>
@@ -574,21 +567,21 @@ export default function Home() {
 
         <section className="closing-section" id="contact">
           <div className="shell">
-            <p className="eyebrow">YOU’VE ALREADY BUILT THE AUDIENCE</p>
+            <p className="eyebrow">GET IN TOUCH</p>
             <div className="closing-layout">
               <h2>
-                They trust your picks.
+                Want a shop
                 <br />
-                <em>Let’s build your shop.</em>
+                <em>for your channel?</em>
               </h2>
             </div>
             <div className="closing-bottom">
               <p>
-                Tell us about your channel. We’ll look at where a shop could
-                fit.
+                Send us your channel link and we’ll tell you whether a shop
+                would suit it.
               </p>
               <a className="action" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">
-                Start the conversation
+                Get in touch
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
             </div>
@@ -598,7 +591,7 @@ export default function Home() {
       <footer className="site-footer">
         <div className="shell footer-main">
           <Brand light />
-          <p>The agency in the creator’s corner.</p>
+          <p>Affiliate shops for creators.</p>
           <a href="#hero-title">
             Back to top
             <ArrowUpRight size={15} />
@@ -607,7 +600,7 @@ export default function Home() {
         <div className="shell footer-bottom">
           <span>© {new Date().getFullYear()} CreatorYield</span>
           <a className="footer-email" href={contactHref} onClick={openContact} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">{contactEmail}</a>
-          <span>Your shop. Your return.</span>
+          <span>Free to build. Paid from what it earns.</span>
         </div>
       </footer>
       <EmailContactDialog open={contactOpen} onOpenChange={setContactOpen} />
