@@ -11,25 +11,25 @@ const products = [
     id: "headphones",
     category: "Everyday",
     name: "The daily headphones",
-    note: "For every edit, every walk, every day.",
+    note: "Used for editing and everyday listening.",
     image: productImages.headphones,
-    tag: "EVERYDAY FAVOURITE",
+    tag: "EVERYDAY",
   },
   {
     id: "camera",
     category: "My kit",
     name: "The camera I keep reaching for",
-    note: "The one behind the videos you watch.",
+    note: "The camera used for most of my videos.",
     image: productImages.camera,
-    tag: "STILL IN MY KIT",
+    tag: "IN MY KIT",
   },
   {
     id: "coffee",
-    category: "Slow mornings",
+    category: "Home",
     name: "A better morning ritual",
-    note: "A small favourite that’s here to stay.",
+    note: "A small daily favourite.",
     image: productImages.coffee,
-    tag: "RECENTLY SHARED",
+    tag: "RECENT",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function Storefront() {
       </div>
       <div
         className="store-window"
-        aria-label="Interactive example of a creator owned shop"
+        aria-label="Interactive example of a creator shop"
       >
         <div className="store-toolbar">
           <span>
@@ -57,7 +57,7 @@ export default function Storefront() {
             <i />
             <i />
           </span>
-          <p>YOUR NAME. YOUR DOMAIN.</p>
+          <p>YOUR SHOP NAME</p>
           <span className="toolbar-dot" />
         </div>
         <div className="store-content">
@@ -71,15 +71,15 @@ export default function Storefront() {
             </span>
           </div>
           <div className="store-heading">
-            <p>USED BY ME. SHARED WITH YOU.</p>
+            <p>PRODUCTS I USE</p>
             <h2>
-              You’ve seen it in my video,
+              Products from my videos,
               <br />
-              <em>it’s in my shop.</em>
+              <em>all in one shop.</em>
             </h2>
           </div>
           <div className="store-tabs" aria-label="Example shop categories">
-            {["All picks", "Everyday", "My kit", "Slow mornings"].map(tab => (
+            {["All picks", "Everyday", "My kit", "Home"].map(tab => (
               <button
                 key={tab}
                 aria-pressed={category === tab}
@@ -135,8 +135,8 @@ export default function Storefront() {
             </div>
           )}
           <div className="store-bottom">
-            <span>New discoveries. Older favourites.</span>
-            <strong>One permanent home.</strong>
+            <span>New products. Older products.</span>
+            <strong>One shop.</strong>
           </div>
         </div>
       </div>
@@ -145,7 +145,7 @@ export default function Storefront() {
           <Check size={17} />
         </span>
         <p>
-          Built by us.<strong>Owned by you.</strong>
+          Built by us.<strong>Free to you.</strong>
         </p>
         <ArrowUpRight size={21} />
       </div>
